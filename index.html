@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bean & Bloom - Artisan Coffee and Fresh Pastries">
+    <title>Bean & Bloom | Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Semantic Header -->
+    <header class="site-header">
+        <div class="container flex-row space-between align-center">
+            <div class="logo">
+                <a href="index.html"><i class="fas fa-coffee"></i> Bean & Bloom</a>
+            </div>
+            <!-- Navigation with Semantic <nav> tag -->
+            <nav class="main-nav">
+                <ul class="flex-row">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Wake Up & Smell the Coffee</h1>
+                <p>Ethically sourced beans, roasted to perfection. Experience the bloom in every cup.</p>
+                <div class="cta-group">
+                    <a href="menu.html" class="btn btn-primary">View Menu</a>
+                    <a href="about.html" class="btn btn-outline">Our Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Grid -->
+        <section class="features container section-padding">
+            <div class="section-header text-center">
+                <h2>Why Choose Us?</h2>
+                <p>We believe in quality, sustainability, and community.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card feature-card">
+                    <i class="fas fa-leaf feature-icon"></i>
+                    <h3>Ethical Sourcing</h3>
+                    <p>Direct trade partnerships ensuring farmers get paid fairly for their amazing beans.</p>
+                </div>
+                <div class="card feature-card">
+                    <i class="fas fa-fire feature-icon"></i>
+                    <h3>Local Roasting</h3>
+                    <p>Small batch roasting right here in the city for maximum freshness and flavor profiles.</p>
+                </div>
+                <div class="card feature-card">
+                    <i class="fas fa-users feature-icon"></i>
+                    <h3>Community First</h3>
+                    <p>A space designed for connection, creativity, and conversation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Product (Flexbox Layout) -->
+        <section class="highlight bg-light section-padding">
+            <div class="container">
+                <div class="flex-row align-center gap-large mobile-stack">
+                    <div class="flex-1">
+                        <img src="images/latte.jpg" alt="Signature Latte Art" class="rounded shadow img-fluid">
+                    </div>
+                    <div class="flex-1">
+                        <span class="subtitle">Signature Drink</span>
+                        <h2>The Velvet Latte</h2>
+                        <p>Our signature espresso blend paired with micro-foamed oat milk and a hint of organic vanilla bean. It's not just a drink; it's a hug in a mug.</p>
+                        <a href="menu.html" class="btn btn-secondary">Taste It Today</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Semantic Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="grid-4 footer-grid">
+                <div class="footer-col">
+                    <h4>Bean & Bloom</h4>
+                    <p>Crafting moments of joy, one cup at a time.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Visit Us</h4>
+                    <p>123 Roast Ave<br>Coffee City, CC 90210</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" name="email" placeholder="Your email" required>
+                        <button type="submit" class="btn-small">Join</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2023 Bean & Bloom Coffee. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

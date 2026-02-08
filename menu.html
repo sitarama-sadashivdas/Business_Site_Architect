@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean & Bloom | Menu</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container flex-row space-between align-center">
+            <div class="logo">
+                <a href="index.html"><i class="fas fa-coffee"></i> Bean & Bloom</a>
+            </div>
+            <nav class="main-nav">
+                <ul class="flex-row">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html" class="active">Menu</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Our Menu</h1>
+                <p>Carefully curated coffee and freshly baked goods.</p>
+            </div>
+        </section>
+
+        <section class="menu-section container section-padding">
+            <h2 class="section-title">Espresso Bar</h2>
+            <!-- Grid Layout for Menu Items -->
+            <div class="grid-2 gap-medium">
+                <div class="menu-item">
+                    <div class="menu-img">
+                        <img src="images/espresso.jpg" alt="Double Espresso">
+                    </div>
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3>Double Espresso</h3>
+                            <span class="price">$3.50</span>
+                        </div>
+                        <p class="menu-desc">Rich, full-bodied shot with a golden crema.</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-img">
+                        <img src="images/latte.jpg" alt="Classic Latte">
+                    </div>
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3>Classic Latte</h3>
+                            <span class="price">$4.75</span>
+                        </div>
+                        <p class="menu-desc">Espresso with steamed milk and a thin layer of foam.</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-img">
+                        <img src="images/cappuccino.jpg" alt="Cappuccino">
+                    </div>
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3>Cappuccino</h3>
+                            <span class="price">$4.50</span>
+                        </div>
+                        <p class="menu-desc">Equal parts espresso, steamed milk, and milk foam.</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-img">
+                        <img src="images/coldbrew.jpg" alt="Cold Brew">
+                    </div>
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3>Nitro Cold Brew</h3>
+                            <span class="price">$5.00</span>
+                        </div>
+                        <p class="menu-desc">Steeped for 24 hours and infused with nitrogen for a creamy texture.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section container section-padding bg-light">
+            <h2 class="section-title">Bakery</h2>
+            <div class="grid-2 gap-medium">
+                <div class="menu-item">
+                    <div class="menu-img">
+                        <img src="images/croissant.jpg" alt="Butter Croissant">
+                    </div>
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3>Butter Croissant</h3>
+                            <span class="price">$3.75</span>
+                        </div>
+                        <p class="menu-desc">Flaky, buttery perfection baked fresh every morning.</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-img">
+                        <img src="images/muffin.jpg" alt="Blueberry Muffin">
+                    </div>
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3>Blueberry Muffin</h3>
+                            <span class="price">$3.25</span>
+                        </div>
+                        <p class="menu-desc">Bursting with fresh blueberries and topped with streusel.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container text-center">
+            <p>&copy; 2023 Bean & Bloom Coffee.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
